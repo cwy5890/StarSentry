@@ -16,7 +16,7 @@ came at the same hourly tick. The recall gain held in every robustness check and
 when the frozen July models and rules were applied to August 2024 (+2.9 points).
 The precision gain did not hold once the rule was retuned.
 
-**Columbia EECS E6893, Group 34** — Yicheng Liu, Weiyi Chen and ZiYan He.
+**Columbia EECS E6893** — Yicheng Liu, Weiyi Chen and ZiYan He.
 
 ## Repository layout
 
